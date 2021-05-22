@@ -2,7 +2,7 @@ Welcome to the Shutter wiki!
 
 # Workarounds
 
-## Second instance crash
+## Second instance crash (for versions up to 0.95)
 
 If Shutter crashes on opening a second instance, apply the following patches to your Gtk2-Unique library (or get them into your distro's package):
 
